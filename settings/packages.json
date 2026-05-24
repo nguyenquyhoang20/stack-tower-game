@@ -1,0 +1,8 @@
+{
+  "cocos-service": {
+    "enabled": true
+  },
+  "engine": {
+    "debug": false
+  }
+}

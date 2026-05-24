@@ -1,0 +1,16 @@
+{
+  "name": "Maze Runner",
+  "uuid": "541c3b92-8a5b-475e-96fd-0b8cf5b74807",
+  "version": "1.0.0",
+  "description": "A classic maze puzzle game - find your way out!",
+  "author": "SuperGame Applicant",
+  "platforms": ["mobile", "web"],
+  "main": "main.js",
+  "type": "2d",
+  "engine": "cocos-creator",
+  "engineVersion": "3.8.0",
+  "scripts": {
+    "start": "cocos run -p web",
+    "build": "cocos build -p web"
+  }
+}
